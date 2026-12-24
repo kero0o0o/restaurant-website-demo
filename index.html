@@ -170,6 +170,7 @@ document.getElementById('lang').onclick=()=>{lang=lang=="ar"?"en":"ar";document.
 d.min=new Date().toISOString().slice(0,10);d.value=d.min;
 f.onsubmit=e=>{e.preventDefault();ok.style.display="block";ok.textContent=lang=="ar"?`تم استلام حجزك يا ${f.n.value} ✓ — ${g.value} يوم ${d.value} الساعة ${t.value}. (هذا موقع تجريبي، لن يتم إرسال رسالة)`:`Thanks ${f.n.value}, your booking is received ✓ — ${g.value} on ${d.value} at ${t.value}. (Demo site: no SMS is sent)`};
 render();
+if(new URLSearchParams(location.search).get('lang')=='en')document.getElementById('lang').click();
 </script>
 </body>
 </html>

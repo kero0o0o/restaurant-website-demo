@@ -2,7 +2,7 @@
 
 A bilingual restaurant website with an interactive menu and table booking.
 
-**Live demo:** https://kero0o0o.github.io/restaurant-website-demo/
+**Live demo:** https://kero0o0o.github.io/restaurant-website-demo/ (English version: https://kero0o0o.github.io/restaurant-website-demo/?lang=en)
 
 ![cover](cover.png)
 
